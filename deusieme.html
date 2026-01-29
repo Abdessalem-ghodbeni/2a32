@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <p>bonjour</p>
+    <!--
+    <h1>ceci le 1er niveau</h1>
+    <h2>ceci le 2eme niveau</h2>
+    <h3>ceci le 3eme niveau</h3>
+    <h4>ceci le 4eme niveau</h4>
+    <h5>ceci le 5eme niveau</h5>
+    <h6>ceci le 6eme niveau</h6>-->
+
+    <!-- <p>
+      Lorem ipsum dolor sit, amet consectetur adipisicing elit. Impedit
+      reprehenderit ratione sit sed vitae laudantium commodi sunt sapiente
+      repellat? Deserunt non similique ipsam quas. Facere, iure obcaecati.
+      Incidunt, odit sed.
+    </p>
+    <ol>
+      <li>maha</li>
+      <li>louay</li>
+      <li>mayssa</li>
+      <li>mohamed</li>
+    </ol>
+
+    <ul>
+      <li>html</li>
+      <li>esprit</li>
+      <li>2A32</li>
+    </ul>
+
+    <p>hello im fine</p>
+    <p>hello from esprit</p>
+
+    <dl>
+      <li>france</li>
+      <li>je suis en canada</li>
+    </dl> -->
+
+    <img src="images/images.jfif" alt="image de bmw" width="150" height="100" />
+
+    <p>
+      je suis maha et je suis
+      <i
+        ><u><b>mechante</b></u></i
+      >
+    </p>
+
+    <!-- <table border="5">
+      <caption>
+        Liste des etudiants
+      </caption>
+      <thead>
+        <tr>
+          <th>name</th>
+          <th>email</th>
+          <th>niveau</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>mohamed</td>
+          <td>mohamed@esprit.tn</td>
+          <td>2A32</td>
+        </tr>
+        <tr>
+          <td>mahe</td>
+          <td>mahe@esprit.tn</td>
+          <td>3A32</td>
+        </tr>
+      </tbody>
+    </table> -->
+    <div>
+      <form action="">
+        <label for="email">email</label>
+        <input
+          type="email"
+          name="email"
+          placeholder="exmp : maha@esprit.tn"
+          pattern=".+@gmail.com"
+          title="email non valide"
+        />
+        <label for="nom"> Votre nom : </label>
+        <input type="text" name="nom" placeholder="exmp : Yassmine" required />
+        <label for="password">Votre password</label>
+        <input
+          type="password"
+          name="password"
+          maxlength="5"
+          minlength="2"
+          autofocus
+        />
+        <label for="age">Votre age</label>
+        <input type="number" name="age" />
+        <label for="datenaissance">votre date naissance</label>
+        <input type="date" name="datenaissance" />
+        <!-- <textarea name="" id=""></textarea> -->
+        <!-- <label for="genre">Genre</label>
+        <input type="radio" name="genre" value="femme" />Femme
+        <input type="radio" name="genre" value="homme" />Homme -->
+
+        <label for="genre">Genre</label>
+        <select name="genre" id="genre">
+          <option value="femme">Femme</option>
+          <option value="homme" selected>Homme</option>
+          <option value="autre">Autre</option>
+        </select>
+        <label for="voiture">votre voiture preferee</label>
+        <input type="checkbox" name="voiture" value="bmw" checked />BMW
+        <input type="checkbox" name="voiture" value="audi" />AUDI
+        <button type="submit">Enregistrer</button>
+        <button type="reset">vider les champs</button>
+      </form>
+    </div>
+  </body>
+</html>
