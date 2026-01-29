@@ -72,5 +72,66 @@
         </tr>
       </tbody>
     </table>
+
+    <script>
+      /*   console.log("hello from 2A32 ");
+      alert("Bonjour les ingénieur");*/
+      //   var x;
+      //   console.log("valeur de x", x);
+      //   x = 20;
+      //   console.log("valeur de x apres affectation", x);
+      //   var nom = "mayssa";
+      //   console.log("i'm ", nom);
+      //   const PI = 3.14;
+      //   console.log("valeur de PI", PI);
+      //   PI = 55;
+
+      //   var my_Name = prompt("entrer votre nom");
+      //   console.log("votre nom est", my_Name);
+      //   confirm("voulez vous vraiment quitter cette page");
+
+      var a = 18;
+      var b = 16;
+
+      if (a > b) {
+        console.log("a est superieur a b");
+      } else {
+        console.log("a est inferieur  a b");
+      }
+
+      var couleur = ["rouge", "vert", "bleu", "jaune"];
+      console.log("notre est ", couleur);
+      for (var i = 0; i < couleur.length; i++) {
+        console.log("element ", i, "est", couleur[i]);
+      }
+      couleur.reverse();
+      console.log("apres le reverse ", couleur);
+      couleur.forEach((element) => {
+        console.log("couleur est ", element);
+      });
+      couleur.push("orange");
+      console.log("apres push ", couleur);
+      var newTbale = [...couleur, "noir", "marron"];
+      console.log("nouveau tableau ", newTbale);
+
+      ch = "yassmine@esprit.tn";
+      var T1 = [1, 2, 3, 4];
+      var T2 = ["a", "b", "c", "d"];
+      console.log(ch.indexOf("y"));
+      console.log(T2.slice(2));
+      var mon_nom = "GHODBENY";
+      console.log("nom en minuscule ", mon_nom.toLowerCase());
+      function soustraction(x, y) {
+        return x - y;
+      }
+      console.log("la soustraction de x et y est ", soustraction(10, 5));
+
+      const soustration2 = (x, y) => {
+        let z = 20;
+        let sous = x - y;
+        return sous;
+      };
+      console.log(soustration2(10, 20));
+    </script>
   </body>
 </html>
